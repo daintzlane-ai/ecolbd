@@ -5,6 +5,6 @@
 
 window.TELEGRAM_CONFIG = {
   enabled: true,
-  botToken: '8751335932:AAHoS96avp1R_OsG0uI9yk1aie02H7Lb2Ms',
-  chatId: '2056358288'
+  botToken: '9120384191:AAEkf-d_rhHeuf0EoFV9weU_xv_47jIEhU4',
+  chatId: '6391118455'
 };
